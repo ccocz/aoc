@@ -8,6 +8,8 @@ int dist(char c, char d) {
     int pos = sal.find(d);
     int pos2 = sal.find(c);
 
+    pos -= pos2;
+
     return (pos - pos2) > 0 ? (pos - pos2) : 6 + (pos - pos2);
 }
 
